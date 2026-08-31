@@ -11,13 +11,13 @@ README.md                                                                    # �
 statistical_analysis_of_currency_exchange_rates_and_categorical_survey_data/
 ├── data/
 │   ├── 2016_Survey_Data.csv                                                 # Категориальные данные
-│   └── rate of currency.xlsx                                                #Количественные данные
+│   └── rate of currency.xlsx                                                # Количественные данные
 ├── notebooks/                                                               # Jupyter Notebook с анализом соответствующих данных
 │   ├── 2016_survey_data_analysis.ipynb
 │   └── analysis_of_currency_rates.ipynb   
 ├── images                       
-│   ├──currency_rates                                                        #Графики анализа изменения валют
-└─  └──survey_data                                                           #Графики анализа категориальных переменных
+│   ├──currency_rates                                                        # Графики анализа изменения валют
+└─  └──survey_data                                                           # Графики анализа категориальных переменных
 </pre>
 ---
 
